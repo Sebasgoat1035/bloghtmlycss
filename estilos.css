@@ -1,0 +1,232 @@
+/* esto es para recetear la margen */
+/* * { margin: 0;
+ padding: 0;
+ }
+  */
+
+h1 {
+  font-size: 2.5em;
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  color: #006400;
+  /* Verde Atlético Nacional */
+  text-align: center;
+  padding: 10px;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.3);
+  /* Sombra en el texto */
+}
+
+h2 {
+  font-family: sans-serif;
+  /* tipo de letra que quieras */
+  font-size: 1.8em;
+  color: #006400;
+}
+
+
+/* si deseo estilixar varios elementos a la vez */
+header,
+section,
+footer,
+aside,
+nav,
+article,
+hgroup {
+  display: block;
+  /*para colocar los elementos en un bloque */
+}
+
+/* alinear los textos del cuerpo */
+body {
+  text-align: center;
+  background: rgb(255, 255, 255);
+  margin: 0;
+  /* sin borde ni margen */
+}
+
+.header {
+  background-color: #ffffff;
+  padding: 20px;
+  width: 100%;
+  /* ocupa todo el ancho de la página */
+  box-sizing: border-box;
+  /* para que el borde no desborde */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.header h1 {
+  text-align: center;
+  /* centra solo el título */
+  margin: 0;
+  /* quita espacio extra */
+  flex: 1;
+  /* ocupa el espacio central */
+}
+
+
+.header img {
+  position: absolute;
+  /* coloca el logo en la esquina izquierda */
+  left: 20px;
+  /* distancia desde el borde izquierdo */
+  height: 50px;
+  /* tamaño del logo, ajusta según necesites */
+}
+
+
+/* Estilos del menú de navegación */
+.menu {
+  background-color: #006400;
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.menu a {
+  color: white;
+  font-size: 1.2em;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 25px;
+  background-color: #2d3436;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background-color: #61b938;
+  /* Verde claro */
+}
+
+.seccion {
+  width: 100%;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+
+article {
+  font-family: 'Arial', sans-serif;
+  font-size: 16px;
+  background-color: #dfdede;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 2px rgba(0, 0, 0, 0.1);
+}
+
+
+/* tabla general */
+.partidos {
+  width: 80%;
+  margin: 0 auto 30px auto;
+  /* centrada y con espacio abajo */
+  border-collapse: collapse;
+  font-family: 'Arial', sans-serif;
+  font-size: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+  /* redondea bien */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezado */
+.partidos th {
+  background-color: #006400;
+  color: white;
+  padding: 12px;
+  text-transform: uppercase;
+}
+
+/* Filas */
+.partidos td {
+  background-color: #dfdede;
+  padding: 12px;
+  text-align: center;
+}
+
+
+/* Columna lateral */
+.columna {
+  width: 280px;
+  float: left;
+  margin-top: 20px;
+}
+
+.columna blockquote {
+  padding: 20px;
+  background-color: #f4f4f4;
+  border-left: 5px solid #530000;
+  font-style: italic;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.contenido {
+  display: flex;
+  justify-content: center;
+  /* centra el bloque completo */
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 1200px;
+  /* ancho máximo del bloque */
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.articulos,
+.video {
+  flex: 1 1 50%;
+  /* cada uno ocupa la mitad del espacio */
+  max-width: 600px;
+  /* límite para que no se agranden demasiado */
+}
+
+/* Video exactamente igual al artículo */
+.video iframe {
+  width: 100%;
+  /* ocupa el 100% de la columna */
+  height: 420px;
+  aspect-ratio: 16 / 9;
+  /* mantiene proporción estándar */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.contactanos {
+  background-color: #2d3436;
+  /* fondo oscuro */
+  color: white;
+  /* texto blanco */
+  text-align: center;
+  /* centrado */
+  padding: 20px 0;
+  /* espacio arriba y abajo */
+}
+
+.contactanos h2 {
+  color: #61b938;
+  /* verde claro para el título */
+  margin-bottom: 15px;
+}
+
+.contactanos a img {
+  margin: 0 5px;
+  /* separación entre logos de redes */
+  vertical-align: middle;
+  /* alineación con el texto */
+}
